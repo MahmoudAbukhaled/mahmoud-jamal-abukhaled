@@ -1,3 +1,4 @@
 Course:ROS 2 & AI Training Course
-# mahmoud-jamal-abukhaled
+name:mahmoud-jamal-abukhaled
+description:JU,Mechatronics
 week-01:

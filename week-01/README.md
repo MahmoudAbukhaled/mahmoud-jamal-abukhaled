@@ -1,0 +1,12 @@
+Week 01 — Weekly Task
+the completed requirements:
+created 4 directories : ros2_workspace,src,logs,config
+created 3 files:README.md,setup_notes.txt,workspace_structure.txt
+the used commands:
+cd [path] /change the direction to targeted path
+mkdir (name) / make a new directory
+touch (name) /make a new file
+nano [path/file name] /open text editor to edit targeted file
+cat [path/file name] /show file contents
+tree [path] /draw the directory and file structure of targeted path
+
