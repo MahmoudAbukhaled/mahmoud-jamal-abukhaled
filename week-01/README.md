@@ -18,3 +18,13 @@ tree [path] /draw the directory and file structure of targeted path
 deliverables:
 
 [workspace_structure](/week-01/workspace_structure.txt)
+'''text
+/home/mah514moud/ros2_workspace
+├── config
+│   └── setup_notes.txt
+├── logs
+├── README.md
+└── src
+
+4 directories, 2 files
+'''
