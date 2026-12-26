@@ -18,7 +18,7 @@ tree [path] /draw the directory and file structure of targeted path
 deliverables:
 
 [workspace_structure](/week-01/workspace_structure.txt)
-'''text
+```text
 /home/mah514moud/ros2_workspace
 ├── config
 │   └── setup_notes.txt
@@ -27,4 +27,19 @@ deliverables:
 └── src
 
 4 directories, 2 files
-'''
+```
+content of "/ros2_workspace/README.md"
+
+```text
+# ROS 2 Workspace
+This workspace is prepared for ROS 2 development.
+- Ubuntu 24.04 LTS
+- ROS 2 Jazzy Jalisco
+```
+
+content of "/ros2_workspace/config/setup_notes.txt"
+```text
+Configuration files will be placed here.
+```
+tree output screenshot
+![tree output](screenshots/tree-output.png)
